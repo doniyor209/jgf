@@ -1,0 +1,130 @@
+.wrapper {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input {
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input:hover {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.3);
+}
+.button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(90deg, #3b82f6, #9333ea, #ec4899);
+  background-size: 200% 200%;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 15px rgba(147, 51, 234, 0.4);
+}
+
+/* Hover эффект */
+.button:hover {
+  background-position: right center; /* плавный перелив */
+  box-shadow: 0 6px 20px rgba(236, 72, 153, 0.6),
+              0 0 15px rgba(59, 130, 246, 0.6);
+  transform: translateY(-2px);
+}
+
+/* Нажатие */
+.button:active {
+  transform: scale(0.96);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.logout {
+  margin-left: 15px;
+  padding: 8px 12px;
+  background: #dc3545;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.logout:hover {
+  background: #b52a37;
+}
+
+
+.quickBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 30px;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  color: white;
+  margin: 8px;
+  background-size: 200% 200%;
+  animation: gradientMove 6s linear infinite;
+  letter-spacing: 0.5px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* 🔴 Админ */
+.quickBtnAdmin {
+  background: linear-gradient(45deg, #ff416c, #ff4b2b, #ff6a00);
+}
+
+/* 🟢 Покупатель */
+.quickBtnUser {
+  background: linear-gradient(45deg, #00b09b, #96c93d, #3ce0b3);
+}
+
+/* Неон при hover */
+.quickBtn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.6),
+              0 0 30px rgba(255, 255, 255, 0.4);
+}
+
+/* Для разных цветов — свечение */
+.quickBtnAdmin:hover {
+  box-shadow: 0 0 15px rgba(255, 75, 43, 0.9),
+              0 0 30px rgba(255, 106, 0, 0.7),
+              0 0 45px rgba(255, 65, 108, 0.6);
+}
+
+.quickBtnUser:hover {
+  box-shadow: 0 0 15px rgba(0, 176, 155, 0.9),
+              0 0 30px rgba(150, 201, 61, 0.7),
+              0 0 45px rgba(60, 224, 179, 0.6);
+}
+
+/* При нажатии */
+.quickBtn:active {
+  transform: scale(0.95);
+}
